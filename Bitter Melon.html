@@ -1,0 +1,2098 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atomy Bitter Melon | Atomy Global Leadership — Atomy Dream Center</title>
+  <meta name="description" content="Atomy Bitter Melon — Glucose Metabolism Support & Healthy Post-Meal Blood Sugar Levels. US Member Price $46.00 (28,000 PV). Atomy Dream Center · Sang Soo Lee." />
+  <style>
+    :root {
+      --atomy-blue: #005eb8;
+      --atomy-sky: #00a3e0;
+      --deep-teal: #0d5c46;
+      --melon-green: #2e7d32;
+      --melon-soft: #eef7f1;
+      --melon-border: #cde4d5;
+      --text-main: #1b242c;
+      --text-muted: #52606d;
+      --bg-page: #f4f7f9;
+      --bg-card: #ffffff;
+      --border-light: #e2e8f0;
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 8px 24px rgba(13, 92, 70, 0.09);
+      --radius-lg: 16px;
+      --radius-md: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", "Apple SD Gothic Neo", sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      font-size: 16px;
+      line-height: 1.65;
+      letter-spacing: -0.02em;
+      word-break: keep-all;
+      overflow-x: hidden;
+    }
+
+    /* Layout Container: Mobile vs PC Mode */
+    .page-shell {
+      width: 100%;
+      margin: 0 auto;
+      transition: max-width 0.25s ease;
+    }
+
+    body.view-mobile .page-shell {
+      max-width: 450px;
+      background: var(--bg-card);
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.08);
+      min-height: 100vh;
+    }
+
+    body.view-pc .page-shell {
+      max-width: 1080px;
+      background: var(--bg-card);
+      box-shadow: 0 0 40px rgba(0, 0, 0, 0.06);
+      min-height: 100vh;
+    }
+
+    /* Top Sticky Control Bar */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-light);
+      padding: 10px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .brand-mini {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 14px;
+      color: var(--atomy-blue);
+      letter-spacing: 0.02em;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--atomy-blue), var(--melon-green));
+      display: inline-block;
+    }
+
+    .controls-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .segmented {
+      display: inline-flex;
+      background: #edf2f7;
+      border-radius: 999px;
+      padding: 3px;
+      border: 1px solid #dce4ec;
+    }
+
+    .segmented button {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .segmented button.active {
+      background: var(--atomy-blue);
+      color: #ffffff;
+      box-shadow: 0 2px 5px rgba(0, 94, 184, 0.25);
+    }
+
+    .view-toggle button.active {
+      background: var(--deep-teal);
+      box-shadow: 0 2px 5px rgba(13, 92, 70, 0.25);
+    }
+
+    /* Sections */
+    section {
+      padding: 32px 20px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    body.view-pc section {
+      padding: 48px 44px;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--deep-teal);
+      background: var(--melon-soft);
+      border: 1px solid var(--melon-border);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.3;
+      margin-bottom: 16px;
+    }
+
+    body.view-pc .section-title {
+      font-size: 28px;
+    }
+
+    /* SECTION 01: HERO */
+    .hero {
+      background: linear-gradient(180deg, #f3faf6 0%, #ffffff 65%);
+      text-align: center;
+    }
+
+    .hero-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      align-items: center;
+    }
+
+    body.view-pc .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      text-align: left;
+      gap: 40px;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: var(--atomy-blue);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .hero-title {
+      font-size: 30px;
+      font-weight: 900;
+      color: var(--text-main);
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    body.view-pc .hero-title {
+      font-size: 38px;
+    }
+
+    .hero-headline {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--deep-teal);
+      margin-bottom: 14px;
+    }
+
+    .hero-desc {
+      font-size: 15px;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    .image-box {
+      width: 100%;
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .image-box img {
+      width: 100%;
+      height: auto;
+      max-height: 360px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .img-placeholder {
+      width: 100%;
+      min-height: 220px;
+      background: linear-gradient(135deg, #f8fafc 0%, #eef7f1 100%);
+      border: 2px dashed #b7d7c3;
+      border-radius: var(--radius-md);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      text-align: center;
+      color: var(--deep-teal);
+    }
+
+    .img-placeholder strong {
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+
+    .img-placeholder span {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* Price & PV Card */
+    .price-card {
+      background: #ffffff;
+      border: 1.5px solid var(--melon-border);
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .price-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 6px 0;
+      border-bottom: 1px dashed #e2e8f0;
+    }
+
+    .price-row:last-child {
+      border-bottom: none;
+    }
+
+    .price-label {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .price-value {
+      font-size: 20px;
+      font-weight: 900;
+      color: var(--atomy-blue);
+    }
+
+    .pv-value {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--deep-teal);
+    }
+
+    .pack-value {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    /* CTA Buttons */
+    .cta-group {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    body.view-mobile .cta-group {
+      grid-template-columns: 1fr;
+    }
+
+    .btn-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 15px 20px;
+      border-radius: var(--radius-md);
+      font-size: 16px;
+      font-weight: 800;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+      text-align: center;
+    }
+
+    .btn-cta:hover:not(.disabled) {
+      transform: translateY(-1px);
+    }
+
+    .btn-buy {
+      background: linear-gradient(135deg, var(--atomy-blue) 0%, #00478f 100%);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(0, 94, 184, 0.28);
+    }
+
+    .btn-signup {
+      background: linear-gradient(135deg, var(--deep-teal) 0%, var(--melon-green) 100%);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(13, 92, 70, 0.25);
+    }
+
+    .btn-cta.disabled {
+      background: #cbd5e1;
+      color: #475569;
+      box-shadow: none;
+      cursor: not-allowed;
+      pointer-events: none;
+    }
+
+    .link-notice {
+      margin-top: 10px;
+      font-size: 13px;
+      color: #b45309;
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      padding: 8px 12px;
+      border-radius: 8px;
+      display: none;
+    }
+
+    .link-notice.visible {
+      display: block;
+    }
+
+    /* SECTION 02: RECOMMENDED FOR */
+    .rec-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    body.view-pc .rec-list {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .rec-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background: var(--melon-soft);
+      border: 1px solid var(--melon-border);
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .rec-check {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--deep-teal);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 900;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+
+    /* SECTION 03: KEY FEATURES */
+    .features-grid {
+      display: grid;
+      gap: 24px;
+    }
+
+    body.view-pc .features-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .feature-card {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .point-tag {
+      display: inline-block;
+      align-self: flex-start;
+      background: var(--atomy-sky);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 6px;
+      letter-spacing: 0.05em;
+    }
+
+    .feature-card h3 {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.35;
+    }
+
+    .feature-card p {
+      font-size: 15px;
+      color: var(--text-muted);
+    }
+
+    /* SECTION 04: PRODUCT DETAILS */
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .spec-table th,
+    .spec-table td {
+      padding: 14px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border-light);
+      font-size: 15px;
+      vertical-align: top;
+    }
+
+    .spec-table th {
+      width: 34%;
+      background: #f8fafc;
+      font-weight: 700;
+      color: var(--deep-teal);
+    }
+
+    .spec-table tr:last-child th,
+    .spec-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* SECTION 05: HOW TO USE */
+    .steps-grid {
+      display: grid;
+      gap: 14px;
+    }
+
+    body.view-pc .steps-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .step-card {
+      background: #f8fafc;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 18px;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--atomy-blue);
+      color: #fff;
+      font-weight: 800;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .step-card h4 {
+      font-size: 16px;
+      font-weight: 800;
+      margin-bottom: 6px;
+      color: var(--text-main);
+    }
+
+    .step-card p {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    /* SECTION 06: FAQ */
+    .faq-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .faq-item {
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: #ffffff;
+    }
+
+    .faq-q {
+      width: 100%;
+      text-align: left;
+      background: #f8fafc;
+      border: none;
+      padding: 16px 18px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-main);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+    }
+
+    .faq-icon {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--atomy-blue);
+      transition: transform 0.2s ease;
+    }
+
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-a {
+      display: none;
+      padding: 16px 18px;
+      font-size: 15px;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border-light);
+      background: #ffffff;
+    }
+
+    .faq-item.open .faq-a {
+      display: block;
+    }
+
+    /* SECTION 07: GLOBAL SUPPORT */
+    .support-wrap {
+      display: grid;
+      gap: 24px;
+    }
+
+    body.view-pc .support-wrap {
+      grid-template-columns: 1.15fr 0.85fr;
+      align-items: start;
+    }
+
+    .leader-card {
+      background: linear-gradient(145deg, #0b2545 0%, #0d4b6e 55%, #0d5c46 100%);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .leader-identity {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+      padding-bottom: 16px;
+      margin-bottom: 16px;
+    }
+
+    /* Separate lines for mobile readability */
+    .leader-line-1 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #7dd3fc;
+      margin-bottom: 4px;
+    }
+
+    .leader-line-2 {
+      font-size: 24px;
+      font-weight: 900;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .leader-line-3 {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: #a7f3d0;
+      margin-bottom: 4px;
+    }
+
+    .leader-line-4 {
+      font-size: 15px;
+      font-weight: 600;
+      color: #e2e8f0;
+    }
+
+    .contact-rows {
+      display: grid;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .contact-row {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 10px;
+      padding: 12px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .contact-info {
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .btn-copy-sm {
+      background: #ffffff;
+      color: #0b2545;
+      border: none;
+      border-radius: 8px;
+      padding: 7px 12px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .btn-copy-url {
+      width: 100%;
+      background: var(--atomy-sky);
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 13px 16px;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .copy-feedback {
+      margin-top: 10px;
+      font-size: 13px;
+      color: #fef08a;
+      min-height: 20px;
+      font-weight: 600;
+    }
+
+    /* QR Card */
+    .qr-card {
+      background: #ffffff;
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .qr-card h3 {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 14px;
+    }
+
+    .qr-box {
+      width: 244px;
+      height: 244px;
+      margin: 0 auto 12px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .qr-box canvas,
+    .qr-box img {
+      width: 220px;
+      height: 220px;
+      display: block;
+    }
+
+    .qr-empty-msg {
+      font-size: 14px;
+      color: var(--text-muted);
+      padding: 16px;
+      line-height: 1.5;
+    }
+
+    .qr-caption {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--deep-teal);
+    }
+
+    /* SECTION 08: DISCLAIMER */
+    .disclaimer-box {
+      background: #f8fafc;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #0b2545;
+      color: #ffffff;
+      padding: 32px 20px;
+      text-align: center;
+    }
+
+    .footer-cta {
+      max-width: 520px;
+      margin: 0 auto 24px;
+    }
+
+    .footer-slogan {
+      font-size: 18px;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      color: #7dd3fc;
+      margin-bottom: 6px;
+    }
+
+    .footer-sub {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: #cbd5e1;
+    }
+
+    /* WORKER-ONLY ADMIN PANEL (?admin=1) */
+    #adminPanel {
+      display: none;
+      background: #fffbeb;
+      border-top: 3px solid #f59e0b;
+      padding: 28px 20px;
+    }
+
+    #adminPanel.open {
+      display: block;
+    }
+
+    .admin-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid #fcd34d;
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .admin-title {
+      font-size: 20px;
+      font-weight: 900;
+      color: #92400e;
+      margin-bottom: 6px;
+    }
+
+    .admin-desc {
+      font-size: 14px;
+      color: #78350f;
+      margin-bottom: 18px;
+    }
+
+    .admin-field {
+      margin-bottom: 16px;
+    }
+
+    .admin-field label {
+      display: block;
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 6px;
+    }
+
+    .admin-field input {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      font-size: 14px;
+      font-family: inherit;
+    }
+
+    .admin-field input:focus {
+      outline: none;
+      border-color: var(--atomy-blue);
+    }
+
+    .admin-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    body.view-mobile .admin-actions {
+      grid-template-columns: 1fr;
+    }
+
+    .btn-admin {
+      padding: 12px 16px;
+      border-radius: 10px;
+      border: none;
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .btn-admin-preview {
+      background: var(--atomy-blue);
+      color: #fff;
+    }
+
+    .btn-admin-export {
+      background: var(--deep-teal);
+      color: #fff;
+      grid-column: 1 / -1;
+      padding: 15px;
+      font-size: 15px;
+    }
+
+    .btn-admin-test {
+      background: #f1f5f9;
+      color: #0f172a;
+      border: 1px solid #cbd5e1;
+    }
+
+    #adminStatus {
+      margin-top: 14px;
+      font-size: 14px;
+      font-weight: 700;
+      color: #065f46;
+    }
+  </style>
+</head>
+<body class="view-mobile">
+  <div class="page-shell">
+    <!-- Top Controls -->
+    <header class="top-bar">
+      <div class="brand-mini">
+        <span class="brand-dot"></span>
+        <span>ATOMY GLOBAL</span>
+      </div>
+      <div class="controls-group">
+        <div class="segmented" role="group" aria-label="Language Switcher">
+          <button type="button" id="lang-en" class="active" onclick="setLang('en')">EN</button>
+          <button type="button" id="lang-es" onclick="setLang('es')">ES</button>
+          <button type="button" id="lang-ko" onclick="setLang('ko')">KO</button>
+        </div>
+        <div class="segmented view-toggle" role="group" aria-label="View Mode Switcher">
+          <button type="button" id="view-mobile-btn" class="active" onclick="setView('mobile')" data-i18n="view_mobile">Mobile</button>
+          <button type="button" id="view-pc-btn" onclick="setView('pc')" data-i18n="view_pc">PC</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- SECTION 01: HERO -->
+    <section class="hero" id="sec-hero">
+      <div class="hero-grid">
+        <div>
+          <span class="hero-badge" data-i18n="hero_badge">DIETARY SUPPLEMENT · HEALTH CARE</span>
+          <h1 class="hero-title" data-i18n="hero_title">Atomy Bitter Melon</h1>
+          <p class="hero-headline" data-i18n="hero_headline">Glucose Metabolism Support & Healthy Post-Meal Blood Sugar Levels</p>
+          <p class="hero-desc" data-i18n="hero_desc">
+            Formulated with patented Immature Bitter Melon Ethanol Extract Powder—a U.S. FDA NDI-listed ingredient made from 100% Korean unripe bitter melon—paired with 4 essential nutrients for 5-in-1 daily metabolic care.
+          </p>
+
+          <div class="price-card">
+            <div class="price-row">
+              <span class="price-label" data-i18n="label_price">US Member Price</span>
+              <span class="price-value">$46.00 USD</span>
+            </div>
+            <div class="price-row">
+              <span class="price-label" data-i18n="label_pv">Point Value (PV)</span>
+              <span class="pv-value">28,000 PV</span>
+            </div>
+            <div class="price-row">
+              <span class="price-label" data-i18n="label_qty">Package & Supply</span>
+              <span class="pack-value" data-i18n="val_qty">1.65g × 60 Packets (99g / 30-Day Supply)</span>
+            </div>
+          </div>
+
+          <div class="cta-group">
+            <a href="#" class="btn-cta btn-buy js-buy-btn" target="_blank" rel="noopener noreferrer" data-i18n="btn_buy">Buy Now</a>
+            <a href="#" class="btn-cta btn-signup js-signup-btn" target="_blank" rel="noopener noreferrer" data-i18n="btn_signup">Free Sign-Up</a>
+          </div>
+          <div class="link-notice js-link-notice" data-i18n="link_notice">
+            Official purchase or sign-up link is currently being updated. Please contact Atomy Dream Center below for direct assistance.
+          </div>
+        </div>
+
+        <div class="image-box">
+          <img src="img1.jpg" alt="Atomy Bitter Melon Main Product" onerror="handleImgError(this, 'img1.jpg — Main Product Image')" />
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02: RECOMMENDED FOR -->
+    <section id="sec-recommended">
+      <span class="section-kicker" data-i18n="rec_kicker">WHO IT'S FOR</span>
+      <h2 class="section-title" data-i18n="rec_title">Recommended For</h2>
+      <ul class="rec-list">
+        <li class="rec-item">
+          <span class="rec-check">✓</span>
+          <span data-i18n="rec_1">Individuals who want to help inhibit post-meal blood sugar spikes and support healthy glucose levels already within the normal range.</span>
+        </li>
+        <li class="rec-item">
+          <span class="rec-check">✓</span>
+          <span data-i18n="rec_2">People who frequently enjoy carbohydrate-rich meals, sweet snacks, or heavy dining habits.</span>
+        </li>
+        <li class="rec-item">
+          <span class="rec-check">✓</span>
+          <span data-i18n="rec_3">Those seeking a convenient, easy-to-swallow daily routine without the intense bitterness of raw bitter melon.</span>
+        </li>
+        <li class="rec-item">
+          <span class="rec-check">✓</span>
+          <span data-i18n="rec_4">Adults looking for multi-functional support combining post-meal glucose care with energy utilization and immune health.</span>
+        </li>
+        <li class="rec-item">
+          <span class="rec-check">✓</span>
+          <span data-i18n="rec_5">Busy individuals who prefer individually sealed portable packets for home, office, or travel.</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- SECTION 03: KEY FEATURES -->
+    <section id="sec-features">
+      <span class="section-kicker" data-i18n="feat_kicker">CORE TECHNOLOGY</span>
+      <h2 class="section-title" data-i18n="feat_title">Key Product Features</h2>
+      <div class="features-grid">
+        <article class="feature-card">
+          <span class="point-tag">POINT 01</span>
+          <div class="image-box">
+            <img src="img2.jpg" alt="Immature Bitter Melon Extract" onerror="handleImgError(this, 'img2.jpg — POINT 01 Visual')" />
+          </div>
+          <h3 data-i18n="p1_title">100% Korean Immature Bitter Melon Extract</h3>
+          <p data-i18n="p1_desc">
+            Harvested within 20–25 days of flowering before bitter seeds form, using only seed-free unripe fruit pulp. Extracted via a patented low-temperature process with a concentrated 3% yield and listed as a U.S. FDA New Dietary Ingredient (NDI).
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <span class="point-tag">POINT 02</span>
+          <div class="image-box">
+            <img src="img3.jpg" alt="Quintuple Care Formula" onerror="handleImgError(this, 'img3.jpg — POINT 02 Visual')" />
+          </div>
+          <h3 data-i18n="p2_title">5-in-1 Quintuple Metabolic Care</h3>
+          <p data-i18n="p2_desc">
+            Combines Immature Bitter Melon Ethanol Extract Powder with Magnesium (energy utilization, nerve & muscle function), Zinc (normal immune function & cell division), Vitamin B6 (protein utilization & homocysteine balance), and Vitamin B12.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <span class="point-tag">POINT 03</span>
+          <div class="image-box">
+            <img src="img4.jpg" alt="3mm Micro-Tablets in Individual Packets" onerror="handleImgError(this, 'img4.jpg — POINT 03 Visual')" />
+          </div>
+          <h3 data-i18n="p3_title">3mm Micro-Tablets & 6 Complementary Botanicals</h3>
+          <p data-i18n="p3_desc">
+            Crafted into ultra-small 3mm micro-tablets sealed in hygienic stick packets for comfortable swallowing without bitter aftertaste, plus 6 selected sub-ingredients including Cinnamon, L-Arginine, Garlic, Onion, Pepper, and Mixed Vegetables.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 04: PRODUCT DETAILS -->
+    <section id="sec-details">
+      <span class="section-kicker" data-i18n="det_kicker">SPECIFICATIONS</span>
+      <h2 class="section-title" data-i18n="det_title">Product Details</h2>
+      <table class="spec-table">
+        <tbody>
+          <tr>
+            <th data-i18n="spec_name_k">Product Name</th>
+            <td data-i18n="spec_name_v">Atomy Bitter Melon (Item Code: A04079)</td>
+          </tr>
+          <tr>
+            <th data-i18n="spec_type_k">Product Type</th>
+            <td data-i18n="spec_type_v">Dietary Supplement (3mm Micro-Tablets)</td>
+          </tr>
+          <tr>
+            <th data-i18n="spec_net_k">Net Weight / Quantity</th>
+            <td data-i18n="spec_net_v">99g (1.65g × 60 Packets / 30-Day Supply)</td>
+          </tr>
+          <tr>
+            <th data-i18n="spec_ing_k">Main & Complementary Ingredients</th>
+            <td data-i18n="spec_ing_v">Immature Bitter Melon Ethanol Extract Powder (100% Korean), Magnesium, Zinc, Vitamin B6, Vitamin B12; Sub-ingredients: Cinnamon Powder, L-Arginine, Pepper Powder, Garlic Extract Powder, Onion Extract Powder, Mixed Vegetable Extract Powder (Contains Soybean).</td>
+          </tr>
+          <tr>
+            <th data-i18n="spec_use_k">Suggested Usage</th>
+            <td data-i18n="spec_use_v">Take 1 packet twice daily (2 packets per day) with plenty of water.</td>
+          </tr>
+          <tr>
+            <th data-i18n="spec_dist_k">Distributor (USA)</th>
+            <td data-i18n="spec_dist_v">Atomy America, Inc. (Federal Way, WA, USA) / Made in Korea</td>
+          </tr>
+          <tr>
+            <th data-i18n="spec_store_k">Storage & Shelf Life</th>
+            <td data-i18n="spec_store_v">Store in a cool, dry place away from direct sunlight and moisture. Keep out of reach of children.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- SECTION 05: HOW TO USE -->
+    <section id="sec-howto">
+      <span class="section-kicker" data-i18n="how_kicker">DAILY ROUTINE</span>
+      <h2 class="section-title" data-i18n="how_title">How to Use</h2>
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-num">1</span>
+          <h4 data-i18n="step1_t">Twice Daily Habit</h4>
+          <p data-i18n="step1_d">Take 1 individual packet twice a day (2 packets total daily), ideally alongside your main meals.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">2</span>
+          <h4 data-i18n="step2_t">Swallow with Water</h4>
+          <p data-i18n="step2_d">Pour the 3mm micro-tablets into your mouth and swallow comfortably with a glass of water—no chewing needed.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">3</span>
+          <h4 data-i18n="step3_t">Consistent 30-Day Care</h4>
+          <p data-i18n="step3_d">Carry single packets in your bag or pocket to stay consistent at work, restaurants, or while traveling.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 06: FAQ -->
+    <section id="sec-faq">
+      <span class="section-kicker" data-i18n="faq_kicker">QUESTIONS & ANSWERS</span>
+      <h2 class="section-title" data-i18n="faq_title">Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button type="button" class="faq-q" onclick="toggleFaq(this)">
+            <span data-i18n="faq1_q">What is the current US member price and PV for Atomy Bitter Melon?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a" data-i18n="faq1_a">
+            On the official Atomy USA Shopping Mall (Item A04079), Atomy Bitter Melon (60 packets) is $46.00 USD and earns 28,000 PV.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q" onclick="toggleFaq(this)">
+            <span data-i18n="faq2_q">Does it taste very bitter like raw bitter melon?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a" data-i18n="faq2_a">
+            No. It is formulated as ultra-small 3mm micro-tablets made from seed-free immature bitter melon pulp, making it easy to swallow with water without lingering bitterness.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q" onclick="toggleFaq(this)">
+            <span data-i18n="faq3_q">How do I become an Atomy member to purchase at member price?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a" data-i18n="faq3_a">
+            Atomy membership is 100% free with no registration fee or mandatory monthly auto-ship. Click the "Free Sign-Up" button or scan the QR code in the Global Support section below.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q" onclick="toggleFaq(this)">
+            <span data-i18n="faq4_q">What are the Atomy USA shipping conditions?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a" data-i18n="faq4_a">
+            For individual orders in the contiguous U.S. states (and APO/FPO/DPO), Atomy USA offers free standard shipping on orders over $99 before tax (or free shipping when shipped to an affiliated Atomy Education Center such as Atomy Dream Center; Alaska, Hawaii, and U.S. territories have separate thresholds).
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 07: GLOBAL SUPPORT -->
+    <section id="sec-support">
+      <span class="section-kicker" data-i18n="sup_kicker">GLOBAL LEADERSHIP CONTACT</span>
+      <h2 class="section-title" data-i18n="sup_title">Global Leadership Contact</h2>
+      <div class="support-wrap">
+        <div class="leader-card">
+          <div class="leader-identity">
+            <div class="leader-line-1" data-i18n="ldr_center">Atomy Dream Center</div>
+            <div class="leader-line-2" data-i18n="ldr_name">Sang Soo Lee</div>
+            <div class="leader-line-3" data-i18n="ldr_brand">ATOMY GLOBAL LEADERSHIP</div>
+            <div class="leader-line-4" data-i18n="ldr_vision">Absolute Quality, Absolute Price</div>
+          </div>
+
+          <div class="contact-rows">
+            <div class="contact-row">
+              <span class="contact-info">KakaoTalk: blue4world</span>
+              <button type="button" class="btn-copy-sm" onclick="copyText('blue4world', 'KakaoTalk ID')" data-i18n="btn_copy_id">Copy ID</button>
+            </div>
+            <div class="contact-row">
+              <span class="contact-info">WhatsApp: blue4world</span>
+              <button type="button" class="btn-copy-sm" onclick="copyText('blue4world', 'WhatsApp ID')" data-i18n="btn_copy_id">Copy ID</button>
+            </div>
+          </div>
+
+          <button type="button" class="btn-copy-url" onclick="copyPageUrl()" data-i18n="btn_copy_url">Copy Current Page URL</button>
+          <div class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></div>
+        </div>
+
+        <div class="qr-card">
+          <h3 data-i18n="qr_heading">Atomy Free Membership Sign-Up</h3>
+          <div class="qr-box" id="qrContainer"></div>
+          <p class="qr-caption" data-i18n="qr_caption">Scan QR for Free Membership</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 08: DISCLAIMER -->
+    <section id="sec-disclaimer">
+      <div class="disclaimer-box">
+        <strong data-i18n="disc_title">FDA Dietary Supplement Disclaimer:</strong>
+        <span data-i18n="disc_body">
+          *These statements have not been evaluated by the Food and Drug Administration (FDA). This product is not intended to diagnose, treat, cure, or prevent any disease. If you are pregnant, nursing, taking medication (including blood glucose-lowering drugs), or have a medical condition, consult your healthcare professional before use. Allergen information: Contains soybean.
+        </span>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-cta">
+        <div class="cta-group">
+          <a href="#" class="btn-cta btn-buy js-buy-btn" target="_blank" rel="noopener noreferrer" data-i18n="btn_buy">Buy Now</a>
+          <a href="#" class="btn-cta btn-signup js-signup-btn" target="_blank" rel="noopener noreferrer" data-i18n="btn_signup">Free Sign-Up</a>
+        </div>
+      </div>
+      <div class="footer-slogan">MY SUCCESS = YOUR SUCCESS.</div>
+      <div class="footer-sub">ATOMY DREAM CENTER · GLOBAL ATOMY LEADERSHIP</div>
+    </footer>
+
+    <!-- WORKER-ONLY ADMIN LINK EDITOR (VISIBLE ONLY WITH ?admin=1) -->
+    <aside id="adminPanel" aria-label="Worker Link Editor">
+      <div class="admin-inner">
+        <h2 class="admin-title">⚙️ 작업자 전용 링크 설정 및 배포용 파일 생성 (?admin=1)</h2>
+        <p class="admin-desc">
+          이 화면은 일반 방문자에게는 절대 보이지 않습니다. 아래에 공식 구매 링크와 무료 회원가입 링크를 입력한 뒤 <strong>[2. 전 세계 배포용 index.html 파일 다운로드]</strong>를 눌러 저장된 파일을 Netlify에 업로드하세요.
+        </p>
+
+        <div class="admin-field">
+          <label for="buyUrlInput">A. PRODUCT PURCHASE LINK (제품 구매 링크 — Buy Now URL)</label>
+          <input type="url" id="buyUrlInput" placeholder="https://us.atomy.com/product/A04079" />
+        </div>
+
+        <div class="admin-field">
+          <label for="signupUrlInput">B. FREE MEMBERSHIP REGISTRATION LINK (무료 회원가입 링크 — Free Sign-Up URL)</label>
+          <input type="url" id="signupUrlInput" placeholder="https://us.atomy.com/..." />
+        </div>
+
+        <div class="admin-actions">
+          <button type="button" class="btn-admin btn-admin-preview" onclick="applyAdminPreview()">1. 현재 화면 미리보기 적용</button>
+          <button type="button" class="btn-admin btn-admin-test" onclick="testAdminUrl('buy')">구매 링크 새창 테스트</button>
+          <button type="button" class="btn-admin btn-admin-test" onclick="testAdminUrl('signup')">회원가입 링크 새창 테스트</button>
+          <button type="button" class="btn-admin btn-admin-export" onclick="exportDeployableHtml()">2. 전 세계 배포용 index.html 파일 다운로드</button>
+        </div>
+
+        <div id="adminStatus" role="status" aria-live="polite"></div>
+      </div>
+    </aside>
+  </div>
+
+  <script id="appScript">
+    const PRODUCT_ID = "product_atomy_bitter_melon";
+    const PUBLIC_CONFIG = {
+      buyUrl: "",
+      signupUrl: ""
+    };
+
+    let activeBuyUrl = PUBLIC_CONFIG.buyUrl || "";
+    let activeSignupUrl = PUBLIC_CONFIG.signupUrl || "";
+    let currentLang = "en";
+    let currentView = "mobile";
+
+    const translations = {
+      en: {
+        view_mobile: "Mobile",
+        view_pc: "PC",
+        hero_badge: "DIETARY SUPPLEMENT · HEALTH CARE",
+        hero_title: "Atomy Bitter Melon",
+        hero_headline: "Glucose Metabolism Support & Healthy Post-Meal Blood Sugar Levels",
+        hero_desc: "Formulated with patented Immature Bitter Melon Ethanol Extract Powder—a U.S. FDA NDI-listed ingredient made from 100% Korean unripe bitter melon—paired with 4 essential nutrients for 5-in-1 daily metabolic care.",
+        label_price: "US Member Price",
+        label_pv: "Point Value (PV)",
+        label_qty: "Package & Supply",
+        val_qty: "1.65g × 60 Packets (99g / 30-Day Supply)",
+        btn_buy: "Buy Now",
+        btn_signup: "Free Sign-Up",
+        link_notice: "Official purchase or sign-up link is currently being updated. Please contact Atomy Dream Center below for direct assistance.",
+        rec_kicker: "WHO IT'S FOR",
+        rec_title: "Recommended For",
+        rec_1: "Individuals who want to help inhibit post-meal blood sugar spikes and support healthy glucose levels already within the normal range.",
+        rec_2: "People who frequently enjoy carbohydrate-rich meals, sweet snacks, or heavy dining habits.",
+        rec_3: "Those seeking a convenient, easy-to-swallow daily routine without the intense bitterness of raw bitter melon.",
+        rec_4: "Adults looking for multi-functional support combining post-meal glucose care with energy utilization and immune health.",
+        rec_5: "Busy individuals who prefer individually sealed portable packets for home, office, or travel.",
+        feat_kicker: "CORE TECHNOLOGY",
+        feat_title: "Key Product Features",
+        p1_title: "100% Korean Immature Bitter Melon Extract",
+        p1_desc: "Harvested within 20–25 days of flowering before bitter seeds form, using only seed-free unripe fruit pulp. Extracted via a patented low-temperature process with a concentrated 3% yield and listed as a U.S. FDA New Dietary Ingredient (NDI).",
+        p2_title: "5-in-1 Quintuple Metabolic Care",
+        p2_desc: "Combines Immature Bitter Melon Ethanol Extract Powder with Magnesium (energy utilization, nerve & muscle function), Zinc (normal immune function & cell division), Vitamin B6 (protein utilization & homocysteine balance), and Vitamin B12.",
+        p3_title: "3mm Micro-Tablets & 6 Complementary Botanicals",
+        p3_desc: "Crafted into ultra-small 3mm micro-tablets sealed in hygienic stick packets for comfortable swallowing without bitter aftertaste, plus 6 selected sub-ingredients including Cinnamon, L-Arginine, Garlic, Onion, Pepper, and Mixed Vegetables.",
+        det_kicker: "SPECIFICATIONS",
+        det_title: "Product Details",
+        spec_name_k: "Product Name",
+        spec_name_v: "Atomy Bitter Melon (Item Code: A04079)",
+        spec_type_k: "Product Type",
+        spec_type_v: "Dietary Supplement (3mm Micro-Tablets)",
+        spec_net_k: "Net Weight / Quantity",
+        spec_net_v: "99g (1.65g × 60 Packets / 30-Day Supply)",
+        spec_ing_k: "Main & Complementary Ingredients",
+        spec_ing_v: "Immature Bitter Melon Ethanol Extract Powder (100% Korean), Magnesium, Zinc, Vitamin B6, Vitamin B12; Sub-ingredients: Cinnamon Powder, L-Arginine, Pepper Powder, Garlic Extract Powder, Onion Extract Powder, Mixed Vegetable Extract Powder (Contains Soybean).",
+        spec_use_k: "Suggested Usage",
+        spec_use_v: "Take 1 packet twice daily (2 packets per day) with plenty of water.",
+        spec_dist_k: "Distributor (USA)",
+        spec_dist_v: "Atomy America, Inc. (Federal Way, WA, USA) / Made in Korea",
+        spec_store_k: "Storage & Shelf Life",
+        spec_store_v: "Store in a cool, dry place away from direct sunlight and moisture. Keep out of reach of children.",
+        how_kicker: "DAILY ROUTINE",
+        how_title: "How to Use",
+        step1_t: "Twice Daily Habit",
+        step1_d: "Take 1 individual packet twice a day (2 packets total daily), ideally alongside your main meals.",
+        step2_t: "Swallow with Water",
+        step2_d: "Pour the 3mm micro-tablets into your mouth and swallow comfortably with a glass of water—no chewing needed.",
+        step3_t: "Consistent 30-Day Care",
+        step3_d: "Carry single packets in your bag or pocket to stay consistent at work, restaurants, or while traveling.",
+        faq_kicker: "QUESTIONS & ANSWERS",
+        faq_title: "Frequently Asked Questions",
+        faq1_q: "What is the current US member price and PV for Atomy Bitter Melon?",
+        faq1_a: "On the official Atomy USA Shopping Mall (Item A04079), Atomy Bitter Melon (60 packets) is $46.00 USD and earns 28,000 PV.",
+        faq2_q: "Does it taste very bitter like raw bitter melon?",
+        faq2_a: "No. It is formulated as ultra-small 3mm micro-tablets made from seed-free immature bitter melon pulp, making it easy to swallow with water without lingering bitterness.",
+        faq3_q: "How do I become an Atomy member to purchase at member price?",
+        faq3_a: "Atomy membership is 100% free with no registration fee or mandatory monthly auto-ship. Click the \"Free Sign-Up\" button or scan the QR code in the Global Support section below.",
+        faq4_q: "What are the Atomy USA shipping conditions?",
+        faq4_a: "For individual orders in the contiguous U.S. states (and APO/FPO/DPO), Atomy USA offers free standard shipping on orders over $99 before tax (or free shipping when shipped to an affiliated Atomy Education Center such as Atomy Dream Center; Alaska, Hawaii, and U.S. territories have separate thresholds).",
+        sup_kicker: "GLOBAL LEADERSHIP CONTACT",
+        sup_title: "Global Leadership Contact",
+        ldr_center: "Atomy Dream Center",
+        ldr_name: "Sang Soo Lee",
+        ldr_brand: "ATOMY GLOBAL LEADERSHIP",
+        ldr_vision: "Absolute Quality, Absolute Price",
+        btn_copy_id: "Copy ID",
+        btn_copy_url: "Copy Current Page URL",
+        qr_heading: "Atomy Free Membership Sign-Up",
+        qr_caption: "Scan QR for Free Membership",
+        disc_title: "FDA Dietary Supplement Disclaimer:",
+        disc_body: "*These statements have not been evaluated by the Food and Drug Administration (FDA). This product is not intended to diagnose, treat, cure, or prevent any disease. If you are pregnant, nursing, taking medication (including blood glucose-lowering drugs), or have a medical condition, consult your healthcare professional before use. Allergen information: Contains soybean."
+      },
+      es: {
+        view_mobile: "Móvil",
+        view_pc: "PC",
+        hero_badge: "SUPLEMENTO DIETÉTICO · SALUD",
+        hero_title: "Atomy Bitter Melon (Melón Amargo)",
+        hero_headline: "Apoyo al Metabolismo de la Glucosa y Niveles Saludables de Azúcar Después de Comer",
+        hero_desc: "Formulado con polvo patentado de extracto etanólico de melón amargo inmaduro 100% coreano —ingrediente registrado como NDI ante la FDA de EE. UU.— combinado con 4 nutrientes esenciales para un cuidado metabólico diario 5 en 1.",
+        label_price: "Precio de Miembro EE. UU.",
+        label_pv: "Valor de Puntos (PV)",
+        label_qty: "Presentación y Duración",
+        val_qty: "1.65g × 60 Sobres (99g / Suministro para 30 días)",
+        btn_buy: "Comprar Ahora",
+        btn_signup: "Registro Gratis",
+        link_notice: "El enlace oficial de compra o registro se está actualizando. Comuníquese con Atomy Dream Center abajo para recibir asistencia directa.",
+        rec_kicker: "PARA QUIÉN ES",
+        rec_title: "Recomendado Para",
+        rec_1: "Personas que desean ayudar a controlar los picos de azúcar después de las comidas y mantener niveles saludables de glucosa dentro del rango normal.",
+        rec_2: "Quienes consumen con frecuencia comidas ricas en carbohidratos, dulces o platos abundantes.",
+        rec_3: "Personas que buscan una rutina diaria práctica y fácil de tragar sin el sabor amargo intenso del melón amargo crudo.",
+        rec_4: "Adultos que desean un apoyo integral que combine el cuidado de la glucosa posprandial con energía e inmunidad.",
+        rec_5: "Personas ocupadas que prefieren sobres individuales portátiles para el hogar, la oficina o los viajes.",
+        feat_kicker: "TECNOLOGÍA PRINCIPAL",
+        feat_title: "Características Clave del Producto",
+        p1_title: "Extracto de Melón Amargo Inmaduro 100% Coreano",
+        p1_desc: "Cosechado entre 20 y 25 días después de la floración antes de que se formen semillas amargas, utilizando solo la pulpa tierna sin semillas. Extraído mediante un proceso patentado a baja temperatura (rendimiento concentrado del 3%) y listado como NDI por la FDA de EE. UU.",
+        p2_title: "Cuidado Metabólico Quíntuple 5 en 1",
+        p2_desc: "Combina extracto de melón amargo inmaduro con Magnesio (uso de energía y función muscular/nerviosa), Zinc (función inmunitaria y división celular), Vitamina B6 (metabolismo de proteínas y homocisteína) y Vitamina B12.",
+        p3_title: "Microtabletas de 3mm y 6 Ingredientes Botánicos",
+        p3_desc: "Microtabletas ultrapequeñas de 3mm en sobres higiénicos para tragar fácilmente sin regusto amargo, complementadas con Canela, L-Arginina, Pimienta, Ajo, Cebolla y Mezcla de Vegetales.",
+        det_kicker: "ESPECIFICACIONES",
+        det_title: "Detalles del Producto",
+        spec_name_k: "Nombre del Producto",
+        spec_name_v: "Atomy Bitter Melon (Código: A04079)",
+        spec_type_k: "Tipo de Producto",
+        spec_type_v: "Suplemento Dietético (Microtabletas de 3mm)",
+        spec_net_k: "Contenido Neto",
+        spec_net_v: "99g (1.65g × 60 Sobres / Suministro para 30 días)",
+        spec_ing_k: "Ingredientes Principales y Complementarios",
+        spec_ing_v: "Polvo de extracto etanólico de melón amargo inmaduro (100% coreano), Magnesio, Zinc, Vitamina B6, Vitamina B12; Ingredientes secundarios: Canela en polvo, L-Arginina, Pimienta en polvo, Extracto de ajo, Extracto de cebolla, Polvo de vegetales mixtos (Contiene soya).",
+        spec_use_k: "Modo de Uso Sugerido",
+        spec_use_v: "Tomar 1 sobre dos veces al día (2 sobres diarios) con abundante agua.",
+        spec_dist_k: "Distribuidor (EE. UU.)",
+        spec_dist_v: "Atomy America, Inc. (Federal Way, WA, EE. UU.) / Hecho en Corea",
+        spec_store_k: "Almacenamiento",
+        spec_store_v: "Conservar en un lugar fresco y seco, lejos de la luz solar directa y la humedad. Mantener fuera del alcance de los niños.",
+        how_kicker: "RUTINA DIARIA",
+        how_title: "Cómo Tomarlo",
+        step1_t: "Hábito Dos Veces al Día",
+        step1_d: "Tome 1 sobre individual dos veces al día (2 sobres en total), preferiblemente junto con sus comidas principales.",
+        step2_t: "Tragar con Agua",
+        step2_d: "Coloque las microtabletas de 3mm en su boca y tráguelas cómodamente con un vaso de agua, sin necesidad de masticar.",
+        step3_t: "Cuidado Constante de 30 Días",
+        step3_d: "Lleve sobres individuales en su bolso o bolsillo para mantener su rutina en el trabajo, restaurantes o viajes.",
+        faq_kicker: "PREGUNTAS Y RESPUESTAS",
+        faq_title: "Preguntas Frecuentes",
+        faq1_q: "¿Cuál es el precio de miembro y PV en EE. UU. para Atomy Bitter Melon?",
+        faq1_a: "En la tienda oficial de Atomy USA (Código A04079), Atomy Bitter Melon (60 sobres) cuesta $46.00 USD y otorga 28,000 PV.",
+        faq2_q: "¿Tiene un sabor muy amargo como el melón amargo crudo?",
+        faq2_a: "No. Está elaborado en microtabletas de 3mm a partir de pulpa de melón amargo inmaduro sin semillas, por lo que se traga fácilmente con agua sin dejar sabor amargo.",
+        faq3_q: "¿Cómo me hago miembro de Atomy para comprar a precio de miembro?",
+        faq3_a: "La membresía de Atomy es 100% gratuita, sin cuota de inscripción ni compras mensuales obligatorias. Haga clic en \"Registro Gratis\" o escanee el código QR en la sección de Contacto Global abajo.",
+        faq4_q: "¿Cuáles son las condiciones de envío de Atomy USA?",
+        faq4_a: "Para pedidos individuales en los estados contiguos de EE. UU. (y APO/FPO/DPO), Atomy USA ofrece envío estándar gratis en compras mayores a $99 antes de impuestos (o envío gratuito al enviarlo a un Centro Educativo afiliado como Atomy Dream Center; Alaska, Hawái y territorios tienen tarifas distintas).",
+        sup_kicker: "CONTACTO DE LIDERAZGO GLOBAL",
+        sup_title: "Contacto de Liderazgo Global",
+        ldr_center: "Atomy Dream Center",
+        ldr_name: "Sang Soo Lee",
+        ldr_brand: "ATOMY GLOBAL LEADERSHIP",
+        ldr_vision: "Calidad Absoluta, Precio Absoluto",
+        btn_copy_id: "Copiar ID",
+        btn_copy_url: "Copiar URL de Esta Página",
+        qr_heading: "Registro Gratuito de Membresía Atomy",
+        qr_caption: "Escanee el QR para Registro Gratis",
+        disc_title: "Aviso Legal de Suplementos Dietéticos (FDA):",
+        disc_body: "*Estas declaraciones no han sido evaluadas por la Administración de Alimentos y Medicamentos (FDA). Este producto no está destinado a diagnosticar, tratar, curar ni prevenir ninguna enfermedad. Si está embarazada, amamantando, tomando medicamentos (incluidos fármacos para reducir la glucosa) o tiene alguna afección médica, consulte a su médico antes de usar. Alérgenos: Contiene soya."
+      },
+      ko: {
+        view_mobile: "모바일",
+        view_pc: "PC",
+        hero_badge: "건강기능식품 · 혈당 건강 케어",
+        hero_title: "애터미 여주 (Atomy Bitter Melon)",
+        hero_headline: "식후 혈당 상승 억제에 도움을 줄 수 있는 5중 기능성 포뮬러",
+        hero_desc: "100% 국내산 미숙여주에서 특허 공법으로 추출한 식약처 개별인정형 원료(미숙여주주정추출분말·미국 FDA NDI 등재)와 4가지 필수 영양소를 한 포에 담은 5중 복합 케어 제품입니다.",
+        label_price: "미국 회원가 (US Price)",
+        label_pv: "포인트 (PV)",
+        label_qty: "용량 및 구성",
+        val_qty: "1.65g × 60포 (99g / 1개월분)",
+        btn_buy: "제품 구매하기",
+        btn_signup: "무료 회원가입",
+        link_notice: "공식 구매 또는 회원가입 링크가 업데이트 중입니다. 아래 애터미 드림센터로 문의해 주시면 즉시 안내해 드립니다.",
+        rec_kicker: "이런 분들께 권해드립니다",
+        rec_title: "섭취 권장 대상",
+        rec_1: "식후 혈당 상승 억제가 필요하거나 평소 건강한 혈당 관리를 원하시는 분",
+        rec_2: "탄수화물 위주의 식사, 달콤하거나 자극적인 음식을 자주 드시는 분",
+        rec_3: "생여주 특유의 강한 쓴맛 없이 간편하게 여주의 핵심 성분을 섭취하고 싶으신 분",
+        rec_4: "식후 혈당 케어와 함께 정상적인 면역기능·에너지 이용까지 한 번에 챙기고 싶으신 분",
+        rec_5: "가정·직장·여행지 어디서나 위생적인 개별 스틱 포장으로 간편하게 관리하고 싶으신 분",
+        feat_kicker: "핵심 기술력",
+        feat_title: "주요 제품 특징",
+        p1_title: "100% 국내산 미숙여주 특허 추출물 & FDA NDI 등재",
+        p1_desc: "씨앗이 여물기 전 개화 후 20~25일 이내 수확한 씨 없는 국내산 미숙여주 과육만을 엄선했습니다. 특허받은 저온 추출 공법으로 3%만 추출되는 핵심 성분을 담았으며 미국 FDA NDI(신규 건강식품 원료)에 등재되었습니다.",
+        p2_title: "식후 혈당부터 면역·에너지까지 5중 복합 케어",
+        p2_desc: "미숙여주주정추출분말(식후 혈당 상승 억제에 도움을 줄 수 있음)에 마그네슘(에너지 이용·신경 및 근육 기능 유지), 아연(정상적인 면역기능·세포분열), 비타민 B6(단백질 이용·혈액 호모시스테인 수준 유지), 비타민 B12를 배합했습니다.",
+        p3_title: "목 넘김이 편한 3mm 초소형 미세 정제 & 6가지 부원료",
+        p3_desc: "쓴맛 부담 없이 물과 함께 부드럽게 삼킬 수 있는 3mm 미세 정제를 스틱 포장에 담았으며, 계피분말·L-아르기닌·후추분말·마늘추출분말·양파추출분말·혼합야채추출분말 등 6가지 부원료를 엄선해 더했습니다.",
+        det_kicker: "제품 상세 정보",
+        det_title: "제품 규격 및 성분",
+        spec_name_k: "제품명",
+        spec_name_v: "애터미 여주 / Atomy Bitter Melon (제품코드: A04079)",
+        spec_type_k: "제품 유형",
+        spec_type_v: "건강기능식품 / Dietary Supplement (3mm 미세 정제)",
+        spec_net_k: "내용량",
+        spec_net_v: "99g (1.65g × 60포 / 30일분)",
+        spec_ing_k: "주원료 및 부원료",
+        spec_ing_v: "미숙여주주정추출분말(100% 국산), 마그네슘, 아연, 비타민 B6, 비타민 B12 / 부원료: 계피분말, L-아르기닌, 후추분말, 마늘추출분말, 양파추출분말, 혼합야채추출분말 (대두 함유)",
+        spec_use_k: "섭취량 및 섭취방법",
+        spec_use_v: "1일 2회, 1회 1포를 충분한 물과 함께 섭취하십시오.",
+        spec_dist_k: "미국 공식 판매원",
+        spec_dist_v: "Atomy America, Inc. (Federal Way, WA, USA) / 원산지: 대한민국",
+        spec_store_k: "보관 방법",
+        spec_store_v: "직사광선과 습기를 피해 서늘하고 건조한 곳에 보관하시고, 어린이 손이 닿지 않는 곳에 두십시오.",
+        how_kicker: "일상 섭취 루틴",
+        how_title: "섭취 방법",
+        step1_t: "하루 두 번, 식사와 함께",
+        step1_d: "1일 2회, 1회 1포씩 규칙적으로 섭취하세요.",
+        step2_t: "물과 함께 간편하게",
+        step2_d: "3mm 초소형 미세 정제이므로 씹지 않고 물과 함께 편안하게 삼키시면 됩니다.",
+        step3_t: "휴대가 간편한 스틱 포장",
+        step3_d: "개별 스틱 포장으로 외식, 직장, 여행 중에도 빠짐없이 챙기실 수 있습니다.",
+        faq_kicker: "자주 묻는 질문",
+        faq_title: "FAQ",
+        faq1_q: "애터미 여주의 미국 회원가와 PV는 얼마인가요?",
+        faq1_a: "애터미 미국 공식 쇼핑몰(제품코드 A04079) 기준 1박스(60포·1개월분) 회원가는 $46.00 USD이며, 28,000 PV가 적립됩니다.",
+        faq2_q: "생여주처럼 쓴맛이 강하지 않나요?",
+        faq2_a: "씨앗이 형성되기 전의 미숙여주 과육만 추출해 3mm 초소형 미세 정제로 만들었기 때문에 쓴맛 부담 없이 물과 함께 깔끔하게 드실 수 있습니다.",
+        faq3_q: "애터미 회원 가입은 어떻게 하나요?",
+        faq3_a: "애터미 회원가입은 가입비나 월간 의무 구매 조건이 전혀 없는 100% 무료입니다. 상단 또는 하단의 [무료 회원가입] 버튼을 누르시거나 아래 QR 코드를 스캔해 주세요.",
+        faq4_q: "애터미 미국 배송 조건은 어떻게 되나요?",
+        faq4_a: "미국 본토(및 APO/FPO/DPO) 개인 주문 시 세전 $99 이상 구매 시 무료 배송이 적용되며, 애터미 드림센터 등 소속 교육센터로 배송 시 금액과 무관하게 무료 배송 혜택을 받으실 수 있습니다. (알래스카·하와이·미국령 지역은 별도 기준 적용)",
+        sup_kicker: "글로벌 리더십 공식 안내",
+        sup_title: "Global Leadership Contact",
+        ldr_center: "애터미 드림센터",
+        ldr_name: "이상수 본부장",
+        ldr_brand: "애터미 글로벌 리더십",
+        ldr_vision: "절대품질 절대가격",
+        btn_copy_id: "아이디 복사",
+        btn_copy_url: "현재 페이지 주소 복사",
+        qr_heading: "애터미 무료 회원가입 QR",
+        qr_caption: "스캔하여 무료 회원가입 진행",
+        disc_title: "FDA 건강기능식품 안내문:",
+        disc_body: "*본 내용은 미국 식품의약국(FDA)의 평가를 받지 않았으며, 본 제품은 질병의 진단, 치료, 완치 또는 예방을 목적으로 하지 않습니다. 임산부·수유부, 의약품(혈당강하제 등) 복용자 및 특이체질인 경우 섭취 전 전문가와 상담하시기 바랍니다. 알레르기 유발물질: 대두 함유."
+      }
+    };
+
+    function isValidHttpUrl(str) {
+      if (!str || typeof str !== "string") return false;
+      try {
+        const u = new URL(str.trim());
+        return u.protocol === "http:" || u.protocol === "https:";
+      } catch (e) {
+        return false;
+      }
+    }
+
+    function setLang(lang) {
+      if (!translations[lang]) lang = "en";
+      currentLang = lang;
+      document.documentElement.lang = lang;
+
+      ["en", "es", "ko"].forEach((code) => {
+        const btn = document.getElementById("lang-" + code);
+        if (btn) btn.classList.toggle("active", code === lang);
+      });
+
+      const dict = translations[lang];
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key] !== undefined) {
+          el.textContent = dict[key];
+        }
+      });
+
+      applyLinksAndQr();
+    }
+
+    function setView(mode) {
+      currentView = mode === "pc" ? "pc" : "mobile";
+      document.body.classList.remove("view-mobile", "view-pc");
+      document.body.classList.add("view-" + currentView);
+
+      const mBtn = document.getElementById("view-mobile-btn");
+      const pBtn = document.getElementById("view-pc-btn");
+      if (mBtn) mBtn.classList.toggle("active", currentView === "mobile");
+      if (pBtn) pBtn.classList.toggle("active", currentView === "pc");
+    }
+
+    function toggleFaq(btn) {
+      const item = btn.closest(".faq-item");
+      if (item) item.classList.toggle("open");
+    }
+
+    function handleImgError(imgEl, labelText) {
+      const box = imgEl.parentElement;
+      if (!box) return;
+      const placeholder = document.createElement("div");
+      placeholder.className = "img-placeholder";
+      const strong = document.createElement("strong");
+      strong.textContent = "Image Asset Needed";
+      const span = document.createElement("span");
+      span.textContent = labelText;
+      placeholder.appendChild(strong);
+      placeholder.appendChild(span);
+      box.replaceChild(placeholder, imgEl);
+    }
+
+    function applyLinksAndQr() {
+      const buyValid = isValidHttpUrl(activeBuyUrl);
+      const signupValid = isValidHttpUrl(activeSignupUrl);
+
+      document.querySelectorAll(".js-buy-btn").forEach((btn) => {
+        if (buyValid) {
+          btn.href = activeBuyUrl.trim();
+          btn.classList.remove("disabled");
+          btn.removeAttribute("aria-disabled");
+        } else {
+          btn.href = "#sec-support";
+          btn.classList.add("disabled");
+          btn.setAttribute("aria-disabled", "true");
+        }
+      });
+
+      document.querySelectorAll(".js-signup-btn").forEach((btn) => {
+        if (signupValid) {
+          btn.href = activeSignupUrl.trim();
+          btn.classList.remove("disabled");
+          btn.removeAttribute("aria-disabled");
+        } else {
+          btn.href = "#sec-support";
+          btn.classList.add("disabled");
+          btn.setAttribute("aria-disabled", "true");
+        }
+      });
+
+      document.querySelectorAll(".js-link-notice").forEach((notice) => {
+        notice.classList.toggle("visible", !buyValid || !signupValid);
+      });
+
+      renderQrCode(signupValid ? activeSignupUrl.trim() : "");
+    }
+
+    function copyText(text, label) {
+      const feedback = document.getElementById("copyFeedback");
+      const msgMap = {
+        en: label + " copied: " + text,
+        es: label + " copiado: " + text,
+        ko: label + " 복사 완료: " + text
+      };
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(() => {
+          if (feedback) feedback.textContent = msgMap[currentLang] || msgMap.en;
+        }).catch(() => fallbackCopy(text, msgMap[currentLang] || msgMap.en));
+      } else {
+        fallbackCopy(text, msgMap[currentLang] || msgMap.en);
+      }
+    }
+
+    function copyPageUrl() {
+      const feedback = document.getElementById("copyFeedback");
+      const url = window.location.href;
+
+      if (window.location.protocol === "file:") {
+        const localMsg = {
+          en: "This is a local file address. Deploy the page online to share a public URL.",
+          es: "Esta es una dirección de archivo local. Publique la página en línea para compartir una URL pública.",
+          ko: "현재 로컬 파일(file:///) 주소입니다. Netlify 등에 업로드한 후 공개 주소를 복사해 공유하세요."
+        };
+        if (feedback) feedback.textContent = localMsg[currentLang] || localMsg.en;
+        return;
+      }
+
+      const copiedMsg = {
+        en: "Page URL Copied!",
+        es: "¡URL de la página copiada!",
+        ko: "현재 페이지 주소가 복사되었습니다! (Page URL Copied!)"
+      };
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(url).then(() => {
+          if (feedback) feedback.textContent = copiedMsg[currentLang] || copiedMsg.en;
+        }).catch(() => fallbackCopy(url, copiedMsg[currentLang] || copiedMsg.en));
+      } else {
+        fallbackCopy(url, copiedMsg[currentLang] || copiedMsg.en);
+      }
+    }
+
+    function fallbackCopy(text, successMessage) {
+      const feedback = document.getElementById("copyFeedback");
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try {
+        document.execCommand("copy");
+        if (feedback) feedback.textContent = successMessage;
+      } catch (err) {
+        if (feedback) feedback.textContent = text;
+      }
+      document.body.removeChild(ta);
+    }
+
+    /* =====================================================================
+       SELF-CONTAINED ISO/IEC 18004 QR CODE GENERATOR (BYTE MODE, ECC-L/M)
+       ===================================================================== */
+    const QRCore = (function () {
+      const EXP = new Array(512);
+      const LOG = new Array(256);
+      let x = 1;
+      for (let i = 0; i < 255; i++) {
+        EXP[i] = x;
+        LOG[x] = i;
+        x <<= 1;
+        if (x & 0x100) x ^= 0x11d;
+      }
+      for (let i = 255; i < 512; i++) EXP[i] = EXP[i - 255];
+
+      function gfMul(a, b) {
+        if (a === 0 || b === 0) return 0;
+        return EXP[LOG[a] + LOG[b]];
+      }
+
+      function rsGenPoly(ecLen) {
+        let poly = [1];
+        for (let i = 0; i < ecLen; i++) {
+          const next = new Array(poly.length + 1).fill(0);
+          const factor = EXP[i];
+          for (let j = 0; j < poly.length; j++) {
+            next[j] ^= poly[j];
+            next[j + 1] ^= gfMul(poly[j], factor);
+          }
+          poly = next;
+        }
+        return poly;
+      }
+
+      function rsEncode(data, ecLen) {
+        const gen = rsGenPoly(ecLen);
+        const res = data.concat(new Array(ecLen).fill(0));
+        for (let i = 0; i < data.length; i++) {
+          const coef = res[i];
+          if (coef !== 0) {
+            for (let j = 0; j < gen.length; j++) {
+              res[i + j] ^= gfMul(gen[j], coef);
+            }
+          }
+        }
+        return res.slice(data.length);
+      }
+
+      // Version 1..10 (ECC Level L) capacity & block structure
+      const VERSIONS = [
+        null,
+        { size: 21, total: 26, ecPerBlock: 7, blocks: [19] },
+        { size: 25, total: 44, ecPerBlock: 10, blocks: [34] },
+        { size: 29, total: 70, ecPerBlock: 15, blocks: [55] },
+        { size: 33, total: 100, ecPerBlock: 20, blocks: [80] },
+        { size: 37, total: 134, ecPerBlock: 26, blocks: [108] },
+        { size: 41, total: 172, ecPerBlock: 18, blocks: [68, 68] },
+        { size: 45, total: 196, ecPerBlock: 20, blocks: [78, 78] },
+        { size: 49, total: 242, ecPerBlock: 24, blocks: [97, 97] },
+        { size: 53, total: 292, ecPerBlock: 30, blocks: [116, 116] },
+        { size: 57, total: 346, ecPerBlock: 18, blocks: [68, 68, 69, 69] }
+      ];
+
+      const ALIGN_POS = [
+        null, [], [6, 18], [6, 22], [6, 26], [6, 30], [6, 34],
+        [6, 22, 38], [6, 24, 42], [6, 26, 46], [6, 28, 50]
+      ];
+
+      function utf8Bytes(str) {
+        const out = [];
+        for (let i = 0; i < str.length; i++) {
+          let c = str.charCodeAt(i);
+          if (c < 0x80) out.push(c);
+          else if (c < 0x800) {
+            out.push(0xc0 | (c >> 6), 0x80 | (c & 0x3f));
+          } else {
+            out.push(0xe0 | (c >> 12), 0x80 | ((c >> 6) & 0x3f), 0x80 | (c & 0x3f));
+          }
+        }
+        return out;
+      }
+
+      function createMatrix(text) {
+        const bytes = utf8Bytes(text);
+        let ver = 1;
+        for (; ver < VERSIONS.length; ver++) {
+          const cap = VERSIONS[ver].blocks.reduce((a, b) => a + b, 0);
+          const headerBytes = ver <= 9 ? 2 : 3;
+          if (bytes.length + headerBytes <= cap) break;
+        }
+        if (ver >= VERSIONS.length) return null;
+
+        const spec = VERSIONS[ver];
+        const dataCap = spec.blocks.reduce((a, b) => a + b, 0);
+        const bits = [];
+        const pushBits = (val, len) => {
+          for (let i = len - 1; i >= 0; i--) bits.push((val >> i) & 1);
+        };
+
+        pushBits(0b0100, 4); // Byte mode
+        pushBits(bytes.length, ver <= 9 ? 8 : 16);
+        bytes.forEach((b) => pushBits(b, 8));
+        pushBits(0, Math.min(4, dataCap * 8 - bits.length));
+        while (bits.length % 8 !== 0) bits.push(0);
+
+        const codewords = [];
+        for (let i = 0; i < bits.length; i += 8) {
+          let b = 0;
+          for (let j = 0; j < 8; j++) b = (b << 1) | bits[i + j];
+          codewords.push(b);
+        }
+        const pads = [0xec, 0x11];
+        let pIdx = 0;
+        while (codewords.length < dataCap) {
+          codewords.push(pads[pIdx % 2]);
+          pIdx++;
+        }
+
+        const dataBlocks = [];
+        const ecBlocks = [];
+        let offset = 0;
+        spec.blocks.forEach((bLen) => {
+          const slice = codewords.slice(offset, offset + bLen);
+          offset += bLen;
+          dataBlocks.push(slice);
+          ecBlocks.push(rsEncode(slice, spec.ecPerBlock));
+        });
+
+        const finalStream = [];
+        const maxDataLen = Math.max(...spec.blocks);
+        for (let i = 0; i < maxDataLen; i++) {
+          dataBlocks.forEach((blk) => {
+            if (i < blk.length) finalStream.push(blk[i]);
+          });
+        }
+        for (let i = 0; i < spec.ecPerBlock; i++) {
+          ecBlocks.forEach((blk) => finalStream.push(blk[i]));
+        }
+
+        const n = spec.size;
+        const grid = Array.from({ length: n }, () => new Array(n).fill(null));
+        const reserved = Array.from({ length: n }, () => new Array(n).fill(false));
+
+        function placeFinder(r, c) {
+          for (let dr = -1; dr <= 7; dr++) {
+            for (let dc = -1; dc <= 7; dc++) {
+              const rr = r + dr, cc = c + dc;
+              if (rr < 0 || rr >= n || cc < 0 || cc >= n) continue;
+              const inOuter = dr >= 0 && dr <= 6 && dc >= 0 && dc <= 6;
+              const onBorder = dr === 0 || dr === 6 || dc === 0 || dc === 6;
+              const inInner = dr >= 2 && dr <= 4 && dc >= 2 && dc <= 4;
+              grid[rr][cc] = inOuter && (onBorder || inInner) ? 1 : 0;
+              reserved[rr][cc] = true;
+            }
+          }
+        }
+
+        placeFinder(0, 0);
+        placeFinder(0, n - 7);
+        placeFinder(n - 7, 0);
+
+        // Alignment patterns
+        const apos = ALIGN_POS[ver];
+        for (let i = 0; i < apos.length; i++) {
+          for (let j = 0; j < apos.length; j++) {
+            const r = apos[i], c = apos[j];
+            if (reserved[r][c]) continue;
+            for (let dr = -2; dr <= 2; dr++) {
+              for (let dc = -2; dc <= 2; dc++) {
+                const dark = Math.abs(dr) === 2 || Math.abs(dc) === 2 || (dr === 0 && dc === 0);
+                grid[r + dr][c + dc] = dark ? 1 : 0;
+                reserved[r + dr][c + dc] = true;
+              }
+            }
+          }
+        }
+
+        // Timing patterns
+        for (let i = 8; i < n - 8; i++) {
+          if (!reserved[6][i]) {
+            grid[6][i] = i % 2 === 0 ? 1 : 0;
+            reserved[6][i] = true;
+          }
+          if (!reserved[i][6]) {
+            grid[i][6] = i % 2 === 0 ? 1 : 0;
+            reserved[i][6] = true;
+          }
+        }
+
+        // Reserve format info & dark module
+        grid[n - 8][8] = 1;
+        reserved[n - 8][8] = true;
+        for (let i = 0; i < 9; i++) {
+          if (i !== 6) {
+            reserved[8][i] = true;
+            reserved[i][8] = true;
+          }
+        }
+        for (let i = 0; i < 8; i++) {
+          reserved[8][n - 1 - i] = true;
+          reserved[n - 1 - i][8] = true;
+        }
+        if (ver >= 7) {
+          for (let i = 0; i < 6; i++) {
+            for (let j = 0; j < 3; j++) {
+              reserved[i][n - 11 + j] = true;
+              reserved[n - 11 + j][i] = true;
+            }
+          }
+        }
+
+        // Place data bits (mask pattern 0: (r + c) % 2 === 0)
+        const bitStream = [];
+        finalStream.forEach((b) => {
+          for (let i = 7; i >= 0; i--) bitStream.push((b >> i) & 1);
+        });
+
+        let bitIdx = 0;
+        let up = true;
+        for (let col = n - 1; col > 0; col -= 2) {
+          if (col === 6) col--;
+          for (let step = 0; step < n; step++) {
+            const row = up ? n - 1 - step : step;
+            for (let dx = 0; dx < 2; dx++) {
+              const cc = col - dx;
+              if (!reserved[row][cc]) {
+                const rawBit = bitIdx < bitStream.length ? bitStream[bitIdx++] : 0;
+                const mask = (row + cc) % 2 === 0 ? 1 : 0;
+                grid[row][cc] = rawBit ^ mask;
+              }
+            }
+          }
+          up = !up;
+        }
+
+        // Format info for ECC-L (01), Mask 0 (000) -> 0x77c4
+        const fmt = 0x77c4;
+        const fmtBits = [];
+        for (let i = 14; i >= 0; i--) fmtBits.push((fmt >> i) & 1);
+
+        const coords1 = [
+          [8, 0], [8, 1], [8, 2], [8, 3], [8, 4], [8, 5], [8, 7], [8, 8],
+          [7, 8], [5, 8], [4, 8], [3, 8], [2, 8], [1, 8], [0, 8]
+        ];
+        const coords2 = [
+          [n - 1, 8], [n - 2, 8], [n - 3, 8], [n - 4, 8], [n - 5, 8], [n - 6, 8], [n - 7, 8],
+          [8, n - 8], [8, n - 7], [8, n - 6], [8, n - 5], [8, n - 4], [8, n - 3], [8, n - 2], [8, n - 1]
+        ];
+        for (let i = 0; i < 15; i++) {
+          grid[coords1[i][0]][coords1[i][1]] = fmtBits[i];
+          grid[coords2[i][0]][coords2[i][1]] = fmtBits[i];
+        }
+
+        // Version info for ver >= 7
+        if (ver >= 7) {
+          const VER_BITS = {
+            7: 0x07c94,
+            8: 0x085bc,
+            9: 0x09a99,
+            10: 0x0a4d3
+          };
+          const vInfo = VER_BITS[ver];
+          for (let i = 0; i < 18; i++) {
+            const bit = (vInfo >> i) & 1;
+            const a = Math.floor(i / 3);
+            const b = n - 11 + (i % 3);
+            grid[a][b] = bit;
+            grid[b][a] = bit;
+          }
+        }
+
+        return grid;
+      }
+
+      return { createMatrix };
+    })();
+
+    function renderQrCode(url) {
+      const container = document.getElementById("qrContainer");
+      if (!container) return;
+      container.innerHTML = "";
+
+      if (!url) {
+        const msg = document.createElement("div");
+        msg.className = "qr-empty-msg";
+        const texts = {
+          en: "Sign-up link is being updated. Please contact us via KakaoTalk or WhatsApp (blue4world) for direct registration.",
+          es: "El enlace de registro se está actualizando. Contáctenos por KakaoTalk o WhatsApp (blue4world) para registro directo.",
+          ko: "회원가입 링크가 업데이트 중입니다. 카카오톡 또는 WhatsApp(blue4world)으로 연락 주시면 바로 안내해 드립니다."
+        };
+        msg.textContent = texts[currentLang] || texts.en;
+        container.appendChild(msg);
+        return;
+      }
+
+      const matrix = QRCore.createMatrix(url);
+      if (!matrix) return;
+
+      const size = 220;
+      const quiet = 4;
+      const count = matrix.length + quiet * 2;
+      const cell = size / count;
+
+      const canvas = document.createElement("canvas");
+      canvas.width = size;
+      canvas.height = size;
+      canvas.setAttribute("aria-label", "Atomy Free Membership QR Code");
+      const ctx = canvas.getContext("2d");
+
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, 0, size, size);
+      ctx.fillStyle = "#000000";
+
+      for (let r = 0; r < matrix.length; r++) {
+        for (let c = 0; c < matrix.length; c++) {
+          if (matrix[r][c] === 1) {
+            ctx.fillRect(
+              Math.floor((c + quiet) * cell),
+              Math.floor((r + quiet) * cell),
+              Math.ceil(cell),
+              Math.ceil(cell)
+            );
+          }
+        }
+      }
+      container.appendChild(canvas);
+    }
+
+    /* =====================================================================
+       WORKER-ONLY ADMIN EDITOR & DEPLOYABLE INDEX.HTML EXPORT (?admin=1)
+       ===================================================================== */
+    function initAdminPanel() {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get("admin") === "1") {
+        const panel = document.getElementById("adminPanel");
+        if (panel) panel.classList.add("open");
+        const buyInput = document.getElementById("buyUrlInput");
+        const signupInput = document.getElementById("signupUrlInput");
+        if (buyInput) buyInput.value = activeBuyUrl;
+        if (signupInput) signupInput.value = activeSignupUrl;
+      }
+    }
+
+    function applyAdminPreview() {
+      const buyVal = document.getElementById("buyUrlInput").value.trim();
+      const signupVal = document.getElementById("signupUrlInput").value.trim();
+      const status = document.getElementById("adminStatus");
+
+      if (buyVal && !isValidHttpUrl(buyVal)) {
+        status.textContent = "⚠️ 구매 링크는 http:// 또는 https:// 로 시작해야 합니다.";
+        return false;
+      }
+      if (signupVal && !isValidHttpUrl(signupVal)) {
+        status.textContent = "⚠️ 무료 회원가입 링크는 http:// 또는 https:// 로 시작해야 합니다.";
+        return false;
+      }
+
+      activeBuyUrl = buyVal;
+      activeSignupUrl = signupVal;
+      applyLinksAndQr();
+      status.textContent = "✅ 현재 화면에 구매/가입 링크와 QR 코드가 즉시 반영되었습니다.";
+      return true;
+    }
+
+    function testAdminUrl(type) {
+      const val = type === "buy"
+        ? document.getElementById("buyUrlInput").value.trim()
+        : document.getElementById("signupUrlInput").value.trim();
+      const status = document.getElementById("adminStatus");
+      if (!isValidHttpUrl(val)) {
+        status.textContent = "⚠️ 유효한 URL(https://...)을 먼저 입력해 주세요.";
+        return;
+      }
+      window.open(val, "_blank", "noopener,noreferrer");
+    }
+
+    function exportDeployableHtml() {
+      if (!applyAdminPreview()) return;
+
+      const buyVal = document.getElementById("buyUrlInput").value.trim();
+      const signupVal = document.getElementById("signupUrlInput").value.trim();
+      const status = document.getElementById("adminStatus");
+
+      // Clone document to build a clean public-ready index.html
+      const clone = document.documentElement.cloneNode(true);
+      clone.setAttribute("lang", "en");
+
+      const cloneBody = clone.querySelector("body");
+      if (cloneBody) {
+        cloneBody.classList.remove("view-pc");
+        cloneBody.classList.add("view-mobile");
+      }
+
+      // Reset language & view buttons in clone to English / Mobile default
+      ["en", "es", "ko"].forEach((code) => {
+        const b = clone.querySelector("#lang-" + code);
+        if (b) b.classList.toggle("active", code === "en");
+      });
+      const mBtn = clone.querySelector("#view-mobile-btn");
+      const pBtn = clone.querySelector("#view-pc-btn");
+      if (mBtn) mBtn.classList.add("active");
+      if (pBtn) pBtn.classList.remove("active");
+
+      // Reset all visible text to English default
+      const enDict = translations.en;
+      clone.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (enDict[key] !== undefined) el.textContent = enDict[key];
+      });
+
+      // Hide admin panel and clear transient inputs/status in exported file
+      const cloneAdmin = clone.querySelector("#adminPanel");
+      if (cloneAdmin) cloneAdmin.classList.remove("open");
+      const cloneBuyIn = clone.querySelector("#buyUrlInput");
+      const cloneSignIn = clone.querySelector("#signupUrlInput");
+      const cloneStatus = clone.querySelector("#adminStatus");
+      const cloneFeedback = clone.querySelector("#copyFeedback");
+      if (cloneBuyIn) cloneBuyIn.setAttribute("value", "");
+      if (cloneSignIn) cloneSignIn.setAttribute("value", "");
+      if (cloneStatus) cloneStatus.textContent = "";
+      if (cloneFeedback) cloneFeedback.textContent = "";
+
+      // Clear runtime canvas so it regenerates cleanly on load
+      const cloneQr = clone.querySelector("#qrContainer");
+      if (cloneQr) cloneQr.innerHTML = "";
+
+      // Inject PUBLIC_CONFIG permanently into #appScript
+      const scriptEl = clone.querySelector("#appScript");
+      if (scriptEl) {
+        const configBlock =
+          "const PUBLIC_CONFIG = {\n" +
+          "      buyUrl: " + JSON.stringify(buyVal) + ",\n" +
+          "      signupUrl: " + JSON.stringify(signupVal) + "\n" +
+          "    };";
+        scriptEl.textContent = scriptEl.textContent.replace(
+          /const PUBLIC_CONFIG = \{[\s\S]*?\};/,
+          configBlock
+        );
+      }
+
+      const finalHtml = "<!DOCTYPE html>\n" + clone.outerHTML;
+      const blob = new Blob([finalHtml], { type: "text/html;charset=utf-8" });
+      const dlUrl = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = dlUrl;
+      a.download = "index.html";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(dlUrl);
+
+      status.textContent = "🎉 전 세계 배포용 index.html 파일이 다운로드되었습니다! 기존 폴더의 index.html을 덮어쓴 후 Netlify에 업로드하세요.";
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      setLang("en");
+      setView("mobile");
+      initAdminPanel();
+    });
+  </script>
+</body>
+</html>
